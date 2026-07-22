@@ -2,17 +2,17 @@
 
 	HURCG: Love & Deliverables! (“HURCG”) is a visual novel and single-player dating simulator game. It was built entirely with the Unity Engine, with code written in Visual Studio Code [C#]. Artwork was primarily self-created on the free Pixilart and Pinetools webpages, with supplemental materials taken from free-to-use sources. The font, rainyhearts, was found on dafont.com. 
 
-	The primary objective of this project was to create a visual novel dating simulator game. However, in the process, we incidentally also created the basic infrastructure to make other visual novels. The primary project element remains the dating simulator game, with the infrastructure as only a secondary product. Thus, this report is divided into two segments: how to build other visual novels using the scripts and how to play the game. 
+	The primary objective of this project was to create a visual novel dating simulator game. However, in the process, I incidentally also created the basic infrastructure to make other visual novels. The primary project element remains the dating simulator game, with the infrastructure as only a secondary product. Thus, this report is divided into two segments: how to build other visual novels using the scripts and how to play the game. 
 
 
 
 # HURCG: Love & Deliverables!
 
-# Video Link: 
+# Video Demo: 
 	https://www.youtube.com/watch?v=epm5SKgB7LU
 
 # Concept:
- 	HURCG (alias “Harvard Undergraduate Romance Consulting Group,” “HURCG: Love & Deliverables”) is a dating simulator-style game (i.e., Doki Doki Literature Club!, I Love You, Colonel Sanders!). The player takes the first-person perspective as a student starting their time at Harvard College, and as they meet other characters, they decide to apply for consulting clubs. Each consulting club is represented by student characters with traits adapted from their real-life counterparts. After a series of essay-writing, coffee chats, and mixers, the player will get an acceptance or rejection decision from each club. 
+ 	HURCG (alias “Harvard Undergraduate Romance Consulting Group,” “HURCG: Love & Deliverables”) is a dating simulator-style game (i.e., Doki Doki Literature Club!; I Love You, Colonel Sanders!). The player takes the first-person perspective as a student starting their time at Harvard College, and as they meet other characters, they decide to apply for consulting clubs. Each consulting club is represented by student characters with traits adapted from their real-life counterparts. After a series of essay-writing, coffee chats, and mixers, the player recieves an acceptance or rejection decision from each club. 
 
 # Mechanics:
 	The title page of the game drops down a text input field for the player to type a username. This username will serve as the name that other characters in the game refer to the player as, and will also be displayed when the player speaks. The [GO] button submits the name and forwards the player to the next Unity scene, where the visual novel begins. 
