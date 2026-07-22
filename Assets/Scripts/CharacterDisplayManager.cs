@@ -12,9 +12,7 @@ public class CharacterDisplayManager : MonoBehaviour
 
     [Header("Settings")]
     public float slideDuration = 0.5f;
-    // How far to the right (in pixels) the character hides
-    public float offScreenOffset = 1000f; 
-    
+
     private Vector2 onScreenPosition;
     private Vector2 offScreenPosition;
     private Coroutine currentAnimation;
@@ -23,13 +21,18 @@ public class CharacterDisplayManager : MonoBehaviour
     {
         if (instance == null) instance = this;
         rectTransform = characterImage.GetComponent<RectTransform>();
-        
+
         // Assume the position in the editor is the "On Screen" spot
         onScreenPosition = rectTransform.anchoredPosition;
-        
-        // Calculate the "Off Screen" spot (slide to the right)
+
+        // Calculate off-screen offset relative to canvas size so it works at any resolution
+        RectTransform canvasRect = GetComponentInParent<Canvas>().rootCanvas.GetComponent<RectTransform>();
+        float canvasHalfWidth = canvasRect.rect.width / 2f;
+        float characterHalfWidth = rectTransform.rect.width / 2f;
+        // Push the character just past the right edge of the canvas
+        float offScreenOffset = (canvasHalfWidth - onScreenPosition.x) + characterHalfWidth;
         offScreenPosition = new Vector2(onScreenPosition.x + offScreenOffset, onScreenPosition.y);
-        
+
         // Start hidden
         rectTransform.anchoredPosition = offScreenPosition;
         characterImage.gameObject.SetActive(false);
