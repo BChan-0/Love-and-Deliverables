@@ -1,0 +1,64 @@
+# Unity generated
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+/MemoryCaptures/
+/Logs/
+
+# Asset Store tools
+**/Assets/AssetStoreTools
+
+# Plastic SCM
+/Assets/Plugins/PlasticSCM*
+.plastic/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+
+# Project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity misc
+sysinfo.txt
+crashlytics-build.properties
+~UnityDirMonSyncFile~*
+**/Assets/AddressableAssetsData/*/*.bin*
+**/Assets/StreamingAssets/aa.meta
+
+# Builds
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Large archives (optional - remove this line if you want Archive.zip tracked)
+Archive.zip
